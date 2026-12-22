@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.jpg" alt="AIR RISE INC — Premium Custom Web Development" width="920" />
+  <img src="assets/brand/banner.jpg" alt="AIR RISE INC — airriseinc.com" width="920" />
 </p>
 
 <p align="center">
