@@ -43,6 +43,21 @@ ABOUT.md         About Us and official-channel list
 BACKLINKS.md     Official public directory
 ```
 
+
+## Who we are
+
+AIR RISE INC is a Staten Island, New York software development and technology consulting company. The live site is airriseinc.com. Related public products include REVOLD AI, REVOLD Blog, CORPIUS, and REVOLD Legal AI.
+
+## Our goal
+
+Publish the company identity, related products, and official contacts so anyone can see who operates AIR RISE INC and how to reach the live site.
+
+## Open to everyone
+
+These About pages and the company site are public. No account is required to read who we are, what we publish, or how to contact us. Company mail: alert@airriseinc.com.
+
+Accessibility notes: [docs/accessibility.html](docs/accessibility.html) · [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
 ## Security
 
 See [`SECURITY.md`](SECURITY.md). Report issues to `alert@airriseinc.com`.

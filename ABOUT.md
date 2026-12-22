@@ -26,6 +26,17 @@ The live About page describes AIR RISE INC & DEVELOPING as a team of software en
 
 The live About page describes AIR RISE INC & DEVELOPING as a full-cycle development and technology consulting company in Staten Island, New York. The public llms.txt catalog (stamp airrise-llms-20261216) lists the company as the developer of digital products and related ventures including REVOLD, CORPIUS, and partner brands. A founding year is not restated here because the live About page does not publish one.
 
+
+## Our goal
+
+Publish the company identity, related products, and official contacts so anyone can see who operates AIR RISE INC and how to reach the live site.
+
+## Open to everyone
+
+These About pages and the company site are public. No account is required to read who we are, what we publish, or how to contact us. Company mail: alert@airriseinc.com.
+
+Accessibility: [ACCESSIBILITY.md](ACCESSIBILITY.md) · [https://lenin1937.github.io/airriseinc/accessibility.html](https://lenin1937.github.io/airriseinc/accessibility.html)
+
 ## Where to go next
 
 | If you want | Go here |
