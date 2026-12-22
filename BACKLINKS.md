@@ -22,7 +22,6 @@ GitHub home: [github.com/Lenin1937/airriseinc](https://github.com/Lenin1937/airr
 | Sitemap | https://airriseinc.com/sitemap_index.xml |
 | llms.txt | https://airriseinc.com/llms.txt |
 | security.txt | https://airriseinc.com/.well-known/security.txt |
-
 | Accessibility pages | https://lenin1937.github.io/airriseinc/accessibility.html |
 
 ## Network
@@ -38,7 +37,6 @@ GitHub home: [github.com/Lenin1937/airriseinc](https://github.com/Lenin1937/airr
 | Sibling blog pack | https://github.com/Lenin1937/revold-blog |
 | CORPIUS pack | https://github.com/Lenin1937/corpius |
 | REVOLD AI pack | https://github.com/Lenin1937/revold-ai |
-
 | Legal AI pack | https://github.com/Lenin1937/revold-legal-ai |
 | Legal AI Pages | https://lenin1937.github.io/revold-legal-ai/ |
 
